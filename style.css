@@ -3,3 +3,10 @@ body{
     font-family : 'Arial';
     background-image : url(https://cdn.hackclub.com/01a282a7-3247-7f28-b531-6020d2050035/bk.jpg)
 }
+
+div{
+    align : center;
+    position: absolute;
+    top: 50px;
+    right: 50px;
+}
