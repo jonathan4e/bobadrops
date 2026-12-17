@@ -1,12 +1,39 @@
-body{
-    text-align : center;
-    font-family : 'Arial';
-    background-image : url(https://cdn.hackclub.com/01a282a7-3247-7f28-b531-6020d2050035/bk.jpg)
+body {
+    margin: 0;
+    overflow: hidden;
+    text-align: center;
+    font-family: Arial;
 }
 
-div{
-    align : center;
-    position: absolute;
-    top: 50px;
-    right: 50px;
+h1 {
+    position: relative;
+    z-index: 2;
+    margin: 16px 0;
+    color:white;
+}
+
+.bk {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+}
+
+.bkimg {
+    width: 200%;
+    height: 100%;
+    background: url("https://static.vecteezy.com/system/resources/previews/076/297/017/non_2x/jungle-forest-platformer-game-looping-background-vector.jpg") repeat-x left bottom / auto 100%;
+    animation: moveIt 3s linear infinite;
+}
+
+.dino {
+    position: fixed;
+    bottom: 40px;
+    left: 25%;
+    height: 80px;
+}
+
+@keyframes moveIt {
+    to {
+        transform: translateX(-50%);
+    }
 }
