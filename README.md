@@ -1,6 +1,6 @@
 # Infinite Dino Runner
 
-made an infinite dino runner for the club boba drops event.
+made an infinite dino runner for the club boba drops event. play it at [https://jonathan4e.github.io/bobadrops](https://jonathan4e.github.io/bobadrops/)
 
 uses css for the animation of scrolling the background. no JS used
 
